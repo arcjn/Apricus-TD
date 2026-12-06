@@ -9,6 +9,10 @@
 [ext_resource type="PackedScene" uid="uid://c6xrea01wnqy2" path="res://Scenes/Building/b_3.tscn" id="7_chwpn"]
 [ext_resource type="PackedScene" uid="uid://byahqawc3v802" path="res://Scenes/Building/b_4.tscn" id="8_af3po"]
 [ext_resource type="PackedScene" uid="uid://cjq82xllbgdqu" path="res://Scenes/Building/b_5.tscn" id="9_uy8f0"]
+[ext_resource type="PackedScene" uid="uid://d3xgfyd26iw5c" path="res://Scenes/path_start.tscn" id="10_af3po"]
+[ext_resource type="PackedScene" uid="uid://dnqyrltmsvljj" path="res://Scenes/path_end.tscn" id="11_uy8f0"]
+[ext_resource type="Script" uid="uid://lg2p5gjwihci" path="res://Scenes/spawner.gd" id="12_6r07y"]
+[ext_resource type="PackedScene" uid="uid://cgsdyatsyyq70" path="res://Enemies/brick.tscn" id="12_uy8f0"]
 
 [node name="Level_1" type="Node2D" unique_id=1531739481]
 
@@ -40,9 +44,6 @@ position = Vector2(379, 284)
 
 [node name="B5" parent="." unique_id=2107279311 instance=ExtResource("9_uy8f0")]
 position = Vector2(59, 364)
-
-[node name="Path" parent="." unique_id=1769693299 instance=ExtResource("5_evi0p")]
-position = Vector2(139, 124)
 
 [node name="Path2" parent="." unique_id=937913941 instance=ExtResource("5_evi0p")]
 position = Vector2(219, 124)
@@ -86,9 +87,6 @@ position = Vector2(779, 364)
 [node name="Path15" parent="." unique_id=1514559144 instance=ExtResource("5_evi0p")]
 position = Vector2(779, 284)
 
-[node name="Path16" parent="." unique_id=2003528285 instance=ExtResource("5_evi0p")]
-position = Vector2(859, 284)
-
 [node name="B6" parent="." unique_id=863522821 instance=ExtResource("4_6444e")]
 position = Vector2(939, 284)
 
@@ -112,3 +110,22 @@ position = Vector2(1099, 524)
 
 [node name="B13" parent="." unique_id=82354121 instance=ExtResource("6_wrinw")]
 position = Vector2(1099, 124)
+
+[node name="B14" parent="." unique_id=292186027 instance=ExtResource("6_wrinw")]
+position = Vector2(619, 124)
+
+[node name="B15" parent="." unique_id=32959653 instance=ExtResource("7_chwpn")]
+position = Vector2(699, 44)
+
+[node name="B16" parent="." unique_id=1043947118 instance=ExtResource("8_af3po")]
+position = Vector2(539, 604)
+
+[node name="path_start" parent="." unique_id=1554725953 instance=ExtResource("10_af3po")]
+position = Vector2(139, 124)
+
+[node name="path_end" parent="." unique_id=688018920 instance=ExtResource("11_uy8f0")]
+position = Vector2(859, 284)
+
+[node name="Spawner" type="Node2D" parent="." unique_id=739908548]
+script = ExtResource("12_6r07y")
+enemy_scene = ExtResource("12_uy8f0")

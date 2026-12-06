@@ -1,12 +1,13 @@
-[gd_scene format=3]
+[gd_scene format=3 uid="uid://dnqyrltmsvljj"]
 
 [ext_resource type="Texture2D" uid="uid://bls63lfej6wqm" path="res://Images/Building_and_path/path.png" id="1_path"]
-[ext_resource type="Script" path="res://Code/path_stripes.gd" id="2_stripes"]
+[ext_resource type="Script" uid="uid://c6ic0005eqki1" path="res://Code/stripes.gd" id="2_fdjn2"]
 
-[node name="PathEnd" type="Sprite2D" unique_id=1406217735 groups=["Path", "PathEnd"]]
+[node name="path_end" type="Sprite2D" unique_id=688018920 groups=["Path", "path_end"]]
+texture_filter = 1
 texture = ExtResource("1_path")
 centered = false
 
-[node name="Stripes" type="Node2D" parent="." unique_id=1406217736]
-script = ExtResource("2_stripes")
+[node name="stripes" type="Node2D" parent="." unique_id=912529638]
+script = ExtResource("2_fdjn2")
 color = Color(0.94509804, 0.72156864, 0.627451, 1)

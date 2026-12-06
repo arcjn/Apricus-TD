@@ -43,13 +43,13 @@ func _on_start():
 	start.disabled = true
 	click_tween.kill()
 	var fade := create_tween().set_parallel()
-	fade.tween_property(start, "modulate:a", 0.0, 0.3)
-	fade.tween_property(start, "scale", Vector2.ONE, 0.1)
+	fade.tween_property(start, "modulate:a", 0.0, 0.4)
+	fade.tween_property(start, "scale", Vector2.ONE, 0.4)
 	for i in range(game_tittle.text.length() - 1, -1, -1):
-		await get_tree().create_timer(0.3 / game_tittle.text.length()).timeout
+		await get_tree().create_timer(0.6 / game_tittle.text.length()).timeout
 		game_tittle.visible_characters = i
 	if fade.is_running(): await fade.finished
 	var appear := create_tween().set_parallel().set_trans(Tween.TRANS_SINE).set_ease(Tween.EASE_IN_OUT)
 	for n in [shade, level_select]:
 		n.show()
-		appear.tween_property(n, "modulate:a", 1.0, 0.2)
+		appear.tween_property(n, "modulate:a", 1.0, 0.9)

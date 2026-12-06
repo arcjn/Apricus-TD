@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://cgsdyatsyyq70"]
+
+[ext_resource type="Texture2D" uid="uid://cnv6km1tbyk4p" path="res://Enemies/brick.png" id="1_d6454"]
+[ext_resource type="Script" uid="uid://dvc711bvd02dn" path="res://Code/enemy.gd" id="2_0ijhr"]
+[ext_resource type="Texture2D" uid="uid://b7jb8fy034vkv" path="res://Enemies/brick_shadow.png" id="3_g588w"]
+
+[node name="brick" type="Sprite2D" unique_id=367821867]
+z_index = 2
+texture_filter = 1
+texture = ExtResource("1_d6454")
+hframes = 2
+script = ExtResource("2_0ijhr")
+
+[node name="shadow" type="Sprite2D" parent="." unique_id=100381062]
+show_behind_parent = true
+position = Vector2(3, 3)
+texture = ExtResource("3_g588w")
+hframes = 2
